@@ -34,7 +34,7 @@
   1. 문서에 대한 이슈 생성
      + `Assignees : 작성자 / Labels : documentation / Projects : winder`
   2. 브랜치 생성
-     + 브랜치명은 문서 디렉토리명과 같게 한다.
+     + 브랜치명은 git-workflow-conventions의 내용에 따른다.
   3. 작성 완료 시  `PR, review, merge` 한다.
 
 + `PR`을 확인하는 `reviewer`가 `master` 브랜치에 변동 내용을 `merge`한 뒤 해당 문서를 docs 레포지토리와 wiki에 최신화한다.
